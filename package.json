@@ -39,6 +39,12 @@
     "grunt-contrib-uglify": "*"
   },
   "dependencies": {
-    "grunt-jquery-builder": "*"
-  }
+    "grunt-jquery-builder": "*",
+    "@snyk/protect": "latest"
+  },
+  "scripts": {
+    "prepublish": "npm run snyk-protect",
+    "snyk-protect": "snyk-protect"
+  },
+  "snyk": true
 }
